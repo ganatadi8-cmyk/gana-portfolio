@@ -51,23 +51,33 @@ Open http://localhost:8000. No build step is required. A browser with WebGL supp
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Page structure, content, base styles and motion controls |
+| `index.html` | Page structure, SEO meta tags, base styles and motion controls |
+| `config.js` | Editable resume config, projects, skills, experience and achievements |
+| `render.js` | Populates sections from `config.js` and checks resume availability |
 | `immersive.css` | Current immersive theme and responsive overrides |
 | `scene.js` | Three.js scene, camera transitions, animation and fallback |
 | `chapters.js` | Scroll chapter indicator and active navigation |
 | `vendor/three.min.js` | Locally bundled Three.js library |
 | `vendor/THREE-LICENSE.txt` | Three.js MIT license |
 | `ganapathi.jpg` | Profile photograph |
+| `public/` | Static assets folder (`resume.pdf` goes here) |
+| `vercel.json` | Rewrites `/resume.pdf` to `/public/resume.pdf` on Vercel |
 
 `style.css`, `portrait.css` and `scroll.js` are retained from the earlier design and are not loaded by the current page.
 
 ## Editing
 
-- Edit profile details, projects and contact links in `index.html`.
+- Edit resume settings, projects (`liveUrl`, descriptions), skills, CVCORP experience bullets and achievements in `config.js`.
+- Edit static profile details and contact links in `index.html`.
 - Adjust the current appearance in `immersive.css`.
 - Change geometry, lighting and camera stops in `scene.js`.
 - Keep section IDs synchronized across `index.html`, `scene.js` and `chapters.js`.
 - Replace `ganapathi.jpg` to update the photograph.
+
+### Resume setup
+
+- **To add or update:** Put `resume.pdf` in `/public` and set `RESUME_ENABLED = true` in `config.js` (to update later, replace `/public/resume.pdf` with the same filename — no code change needed).
+- **To delete or hide:** Set `RESUME_ENABLED = false` in `config.js` or delete `/public/resume.pdf`. The Download Resume buttons hide automatically when disabled or missing.
 
 ## Hosting
 
