@@ -127,11 +127,11 @@ const EXPERIENCE = [
   {
     period: "MAY — JUNE 2026",
     role: "Intern · CVCORP",
-    location: "Hyderabad · 2 months",
+    location: "Hyderabad · 6 weeks",
     description: [
-      "Worked on [what I built] using [technologies].",
-      "Collaborated with the team on [feature/module].",
-      "Result: [impact or learning]."
+      "Built an AI-powered Resume Analyzer using Python, FastAPI, React.js, SQL, and PyMuPDF.",
+      "Collaborated with a 4-member team to integrate PDF parsing, backend APIs, and the frontend dashboard.",
+      "Result: Shipped a functional full-stack prototype and strengthened practical skills in Python full-stack development and team collaboration."
     ]
   }
 ];
